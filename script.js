@@ -1,4 +1,4 @@
-const BIO = "Write your bio here.";
+const BIO = "Jesus died on the cross for your sins and by believing in Him you may receive that Grace. Christ set up the Roman Catholic Church so that you may receive His sacraments and learn about His nature and commands. Submit to Christ through the Roman Pontiff, repent, and be baptized. God bless!";
 
 const LINKS = {
   Discord: "https://discord.com/user/1488130696487895172",
