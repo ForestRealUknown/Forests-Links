@@ -1,7 +1,7 @@
 const BIO = "Jesus died on the cross for your sins and by believing in Him you may receive that Grace. Christ set up the Roman Catholic Church so that you may receive His sacraments and learn about His nature and commands. Submit to Christ through the Roman Pontiff, repent, and be baptized. God bless!";
 
 const LINKS = {
-  Discord: "https://discord.com/user/1488130696487895172",
+  Discord: "https://discord.com/users/1488130696487895172",
   TikTok: "https://www.tiktok.com/@ofc_forest",
   YouTube: "https://www.youtube.com/@Unkn0wnF0r3st",
   Roblox: "https://www.roblox.com/users/11941410672/profile",
